@@ -1,0 +1,51 @@
+/* styles/chi-tracker.css */
+
+.chi-tracker-panel {
+  position: fixed;
+  background: rgba(0, 0, 0, 0.8);
+  border: 1px solid #7a5c3c;
+  border-radius: 6px;
+  padding: 6px 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.6);
+  z-index: 100;
+  font-family: "Signika", sans-serif;
+  pointer-events: auto;
+  user-select: none;
+}
+
+.chi-tracker-content {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.chi-label {
+  color: #e0c9a6;
+  font-weight: 600;
+  font-size: 14px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.chi-input {
+  width: 50px;
+  height: 24px;
+  padding: 2px 4px;
+  border: 1px solid #7a5c3c;
+  border-radius: 4px;
+  background: rgba(20, 20, 20, 0.9);
+  color: #f0e6d2;
+  font-size: 14px;
+  text-align: center;
+}
+
+.chi-input:focus {
+  outline: none;
+  border-color: #c9a227;
+  box-shadow: 0 0 4px rgba(201, 162, 39, 0.6);
+}
+
+.chi-input:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
